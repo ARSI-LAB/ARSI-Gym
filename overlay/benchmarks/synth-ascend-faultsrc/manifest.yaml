@@ -1,0 +1,29 @@
+name: synth-ascend-faultsrc
+version: 0.1.0
+experimental: true
+kind: benchmark
+integration_profile: custom-gym-agent-loop
+domain: agent
+description: DataForge Gym-native environment package ascend-faultsrc
+modality: text
+licensing: Apache-2.0
+authors:
+- DataForge
+reward:
+  range:
+  - 0.0
+  - 1.0
+  higher_is_better: true
+determinism: seeded
+resources_server: synth_env
+agent_server: synth_env_agent
+model_server: policy_model
+datasets:
+- name: synth-ascend-faultsrc
+  type: benchmark
+  jsonl_fpath: benchmarks/synth-ascend-faultsrc/data/synth-ascend-faultsrc.jsonl
+  prepare_script: benchmarks/synth-ascend-faultsrc/prepare.py
+  num_repeats: 1
+prompt_source: prepared
+canonical_split: benchmark
+lifecycle: active

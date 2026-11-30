@@ -1,0 +1,50 @@
+{
+  "assets": {
+    "config": "benchmarks/synth-ascend-faultsrc/config.yaml",
+    "configDsh": "benchmarks/synth-ascend-faultsrc/config_dsh.yaml",
+    "generatedData": "benchmarks/synth-ascend-faultsrc/data/synth-ascend-faultsrc.jsonl",
+    "manifest": "benchmarks/synth-ascend-faultsrc/manifest.yaml",
+    "packageZip": "benchmarks/synth-ascend-faultsrc/assets/gym-env-package-v7-548d6fb522f01bfe.zip",
+    "prepareScript": "benchmarks/synth-ascend-faultsrc/prepare.py",
+    "prompt": "benchmarks/prompts/synth-ascend-faultsrc/agent.yaml",
+    "promptDsh": "benchmarks/prompts/synth-ascend-faultsrc/agent_dsh.yaml"
+  },
+  "benchmark": "synth-ascend-faultsrc",
+  "gymContract": {
+    "design": "Gym:合成环境接入设计_v0.2.md",
+    "sections": [
+      "3.5",
+      "3.6"
+    ],
+    "taskFields": [
+      "task_id",
+      "env_release",
+      "goal",
+      "success_check",
+      "max_steps",
+      "seed"
+    ],
+    "taskSchema": "synth-env-task-v1"
+  },
+  "registration": {
+    "component": "benchmarks/synth-ascend-faultsrc",
+    "packagePath": "benchmarks/synth-ascend-faultsrc/assets/gym-env-package-v7-548d6fb522f01bfe.zip",
+    "status": "registered"
+  },
+  "release": {
+    "assetSha256": "97153589474108cafe3b5060c3e7a9482d47bac68a8134550df761cb79fd6d7b",
+    "buildFingerprint": "dataforge-548d6fb522f01bfe",
+    "fingerprint": "548d6fb522f01bfe",
+    "refId": "ascend-faultsrc",
+    "version": 7
+  },
+  "runnable": true,
+  "schemaVersion": "env-gym-publish-v1",
+  "status": "published",
+  "taskset": {
+    "fingerprint": "56cb2593213d6cdf",
+    "itemCount": 94,
+    "refId": "ascend-faultsrc-env",
+    "version": 7
+  }
+}
