@@ -1,0 +1,10 @@
+# Install the host-supplied materialized AgentBundle inside the DSH adapter and
+# execute it for GAIA rollouts in a run-local DSH home.
+gaia_dsh_agent:
+  responses_api_agents:
+    dsh_agent:
+      dsh_command: ${oc.env:GYM_DSH_COMMAND}
+      workspace_root: ${oc.env:GYM_DSH_WORKSPACE_ROOT}
+      timeout: ${oc.env:GYM_DSH_TIMEOUT_S,300}
+      dsh_host_home: ${oc.env:GYM_DSH_HOST_HOME,null}
+      dsh_base_patch: ${oc.env:GYM_DSH_BASE_PATCH,null}

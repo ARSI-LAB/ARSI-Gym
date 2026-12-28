@@ -1,0 +1,14 @@
+config_paths:
+- resources_servers/synth_env/configs/synth_env.yaml
+- responses_api_agents/synth_env_agent/configs/synth_env_agent.yaml
+- responses_api_models/openai_model/configs/openai_model.yaml
+synth_ascend_faultsrc_agent:
+  _inherit_from: synth_env_agent
+  responses_api_agents:
+    synth_env_agent:
+      datasets:
+      - name: synth-ascend-faultsrc
+        type: benchmark
+        jsonl_fpath: benchmarks/synth-ascend-faultsrc/data/synth-ascend-faultsrc.jsonl
+        prompt_config: benchmarks/prompts/synth-ascend-faultsrc/agent.yaml
+        prepare_script: benchmarks/synth-ascend-faultsrc/prepare.py
